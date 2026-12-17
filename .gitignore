@@ -1,0 +1,11 @@
+openhab/userdata/uuid
+openhab/userdata/openhabcloud/secret
+openhab/userdata/logs/
+openhab/userdata/cache/
+openhab/userdata/tmp/
+mosquitto/data/
+mosquitto/log/
+influxdb/
+__pycache__/
+*.pyc
+.env
